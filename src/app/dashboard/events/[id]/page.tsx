@@ -89,26 +89,7 @@ export default function EventDetailsPage() {
             </div>
           </div>
 
-          <div className="bg-pink/20 rounded-[2rem] shadow-sm border-2 border-maroon/20 p-8 relative overflow-hidden">
-            <div className="absolute -right-10 -top-10 w-32 h-32 bg-maroon/5 rounded-full blur-2xl"></div>
-            <div className="relative z-10">
-              <h3 className="text-xl font-bold text-gray-900 mb-6">Tickets</h3>
-              <div className="space-y-4 mb-8">
-                {tiers.map(t => (
-                  <div key={t.id} className="flex justify-between items-center bg-white/50 p-3 rounded-xl border border-white">
-                    <span className="font-bold text-gray-900 text-sm">{t.name}</span>
-                    <span className="font-bold text-maroon">UGX {parseFloat(t.price).toLocaleString()}</span>
-                  </div>
-                ))}
-              </div>
-              
-              <Link href={`/dashboard/events/${event.id}/checkout`} className="block text-center">
-                <button className="w-full bg-maroon text-white font-bold py-4 rounded-xl shadow-md shadow-maroon/20 hover:bg-maroon-dark transition-all">
-                  Get Tickets / RSVP
-                </button>
-              </Link>
-            </div>
-          </div>
+
         </div>
 
       </div>

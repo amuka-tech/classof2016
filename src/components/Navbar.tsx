@@ -54,13 +54,11 @@ export function Navbar() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex justify-between items-center h-20">
         
         {/* LOGO */}
-        <Link href="/" className="flex items-center group">
-          <div className="w-12 h-12 bg-maroon rounded-full flex items-center justify-center mr-3 shadow-lg group-hover:scale-105 transition-transform">
-            <span className="text-white font-black text-xl tracking-tighter">A<span className="text-pink">P</span>S</span>
+        <Link href="/" className="flex items-center space-x-3 group">
+          <div className="w-10 h-10 bg-maroon rounded-lg flex items-center justify-center text-white font-bold text-xl shadow-lg group-hover:bg-maroon-dark transition-colors">
+            LTC
           </div>
-          <div>
-            <span className="font-black text-xl text-gray-900 tracking-tight block leading-tight">Adyel Primary<br/><span className="text-maroon text-sm">Alumni Network</span></span>
-          </div>
+          <span className="font-black text-xl text-gray-900 tracking-tight block leading-tight">Class of 2016<br/><span className="text-maroon text-sm">Lira Town College</span></span>
         </Link>
         
         {/* DESKTOP NAV */}
@@ -85,14 +83,7 @@ export function Navbar() {
 
         {/* ACTIONS */}
         <div className="flex items-center space-x-4">
-          {!loading && !user ? (
-            <div className="hidden md:flex items-center gap-3">
-              <Link href="/login" className="text-gray-700 font-bold hover:text-maroon transition-colors text-sm px-4">Log in</Link>
-              <Link href="/register" className="bg-maroon text-white px-6 py-2.5 rounded-full font-bold text-sm hover:bg-maroon-dark transition-all shadow-md shadow-maroon/20 hover:shadow-lg hover:-translate-y-0.5">
-                Join Network
-              </Link>
-            </div>
-          ) : !loading && user ? (
+          {!loading && user ? (
             <div className="relative">
               <button 
                 onClick={() => setIsDropdownOpen(!isDropdownOpen)}
@@ -147,12 +138,7 @@ export function Navbar() {
               </Link>
             )
           })}
-          {!loading && !user && (
-            <div className="pt-4 mt-2 border-t border-gray-100 flex flex-col gap-2">
-              <Link href="/login" onClick={() => setIsMobileMenuOpen(false)} className="w-full text-center bg-gray-50 text-gray-700 font-bold py-3 rounded-xl hover:bg-gray-100">Log in</Link>
-              <Link href="/register" onClick={() => setIsMobileMenuOpen(false)} className="w-full text-center bg-maroon text-white font-bold py-3 rounded-xl hover:bg-maroon-dark">Join Network</Link>
-            </div>
-          )}
+
         </div>
       )}
     </header>

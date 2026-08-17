@@ -81,24 +81,7 @@ export default function ProductDetailPage({ params }: { params: Promise<{ id: st
               <p>{product.description}</p>
             </div>
 
-            <div className="mt-auto pt-6 border-t border-gray-200">
-              <Card className="bg-pink/10 border-pink/20 shadow-none">
-                <CardContent className="p-6 text-center">
-                  <h3 className="text-lg font-bold text-maroon-dark mb-2">Member Exclusive Shopping</h3>
-                  <p className="text-sm text-gray-600 mb-6">
-                    Purchasing official merchandise requires an Adyel Alumni account. Registered members may also receive exclusive discounts on select items.
-                  </p>
-                  <div className="flex gap-4 justify-center">
-                    <Link href="/login" className="flex-1">
-                      <Button className="w-full bg-darkblue hover:bg-blue-900 text-white">Login to Purchase</Button>
-                    </Link>
-                    <Link href="/membership" className="flex-1">
-                      <Button variant="outline" className="w-full border-darkblue text-darkblue hover:bg-darkblue hover:text-white">Join Alumni</Button>
-                    </Link>
-                  </div>
-                </CardContent>
-              </Card>
-            </div>
+
 
           </div>
         </div>

@@ -29,7 +29,7 @@ export default function NewsPage() {
         <div className="container mx-auto px-4 text-center">
           <h1 className="text-4xl md:text-5xl font-bold text-gray-900 mb-6">School & Alumni News</h1>
           <p className="text-xl text-gray-600 max-w-2xl mx-auto">
-            Stay up to date with the latest developments, achievements, and announcements from Adyel Primary School and its vibrant alumni community.
+            Stay up to date with the latest developments, achievements, and announcements from Lira Town College and its vibrant alumni community.
           </p>
         </div>
       </section>
@@ -79,24 +79,6 @@ export default function NewsPage() {
         </div>
       </section>
 
-      {/* Newsletter CTA */}
-      <section className="bg-darkblue py-16 text-white mt-auto">
-        <div className="container mx-auto px-4 text-center max-w-3xl">
-          <h2 className="text-3xl font-bold mb-4">Never Miss an Update</h2>
-          <p className="text-skyblue/80 mb-8">Subscribe to the Adyel Alumni newsletter to get the latest news delivered straight to your inbox.</p>
-          <form className="flex flex-col sm:flex-row gap-3 max-w-xl mx-auto" onSubmit={(e) => { e.preventDefault(); alert('Subscribed successfully!'); }}>
-            <input 
-              type="email" 
-              placeholder="Enter your email address" 
-              required
-              className="flex-1 px-4 py-3 rounded-lg text-gray-900 focus:outline-none focus:ring-2 focus:ring-maroon"
-            />
-            <Button type="submit" className="bg-maroon hover:bg-maroon-dark px-8 py-3 whitespace-nowrap">
-              Subscribe Now
-            </Button>
-          </form>
-        </div>
-      </section>
     </div>
   );
 }

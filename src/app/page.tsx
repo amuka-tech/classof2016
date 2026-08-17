@@ -10,11 +10,7 @@ export default async function Home() {
   const token = cookieStore.get('auth_token')?.value;
   const isLoggedIn = !!token;
 
-  const stats = [
-    { label: "Years Since Founding", value: "40+" },
-    { label: "Registered Alumni", value: "2,500+" },
-    { label: "Projects Completed", value: "15" }
-  ];
+
 
   // Fetch dynamic content
   let latestNews: any[] = [];
@@ -47,7 +43,7 @@ export default async function Home() {
           <div className="absolute inset-0 bg-maroon/70 mix-blend-multiply z-10"></div>
           <Image 
             src="/hero-bg.png" 
-            alt="Adyel Alumni Gathering"
+            alt="LTC Alumni Gathering"
             fill
             className="object-cover object-center"
             priority
@@ -58,24 +54,18 @@ export default async function Home() {
           <span className="inline-block py-1 px-3 rounded-full bg-white/20 backdrop-blur-md text-white border border-white/30 text-sm font-semibold tracking-wider mb-6 animate-fade-in-up">
             WELCOME HOME
           </span>
-          <h1 className="text-5xl md:text-7xl font-extrabold text-white mb-2 drop-shadow-lg tracking-tight">
-            THE GOAT
+          <h1 className="text-5xl md:text-7xl font-extrabold text-white mb-2 drop-shadow-lg tracking-tight uppercase">
+            CLASS OF 2016
           </h1>
-          <p className="text-xl md:text-3xl font-medium text-pink mb-10 drop-shadow-md">
-            Greatest of All Time
+          <p className="text-xl md:text-3xl font-medium text-pink mb-10 drop-shadow-md uppercase">
+            AGED TO PERFECTION SINCE 2016
           </p>
           
           <div className="flex flex-col sm:flex-row gap-4 justify-center w-full sm:w-auto">
-            {isLoggedIn ? (
+            {isLoggedIn && (
               <Link href="/dashboard" className="w-full sm:w-auto">
                 <Button size="lg" className="w-full sm:w-auto shadow-xl hover:shadow-2xl hover:-translate-y-1 transition-all duration-300">
                   Go to Dashboard
-                </Button>
-              </Link>
-            ) : (
-              <Link href="/membership" className="w-full sm:w-auto">
-                <Button size="lg" className="w-full sm:w-auto shadow-xl hover:shadow-2xl hover:-translate-y-1 transition-all duration-300">
-                  Join the Alumni Network
                 </Button>
               </Link>
             )}
@@ -91,19 +81,7 @@ export default async function Home() {
         <div className="absolute bottom-0 w-full h-16 bg-gradient-to-t from-white to-transparent z-20"></div>
       </section>
 
-      {/* Quick Stats Section */}
-      <section className="py-16 bg-white relative z-30 -mt-8 rounded-t-3xl shadow-[0_-10px_40px_-15px_rgba(0,0,0,0.1)] mx-4 md:mx-10 lg:mx-20">
-        <div className="container mx-auto px-4">
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
-            {stats.map((stat, idx) => (
-              <div key={idx} className="text-center p-6 rounded-2xl bg-gray-50 border border-gray-100 shadow-sm hover:shadow-md transition-shadow">
-                <div className="text-4xl md:text-5xl font-extrabold text-maroon mb-2">{stat.value}</div>
-                <div className="text-gray-600 font-medium">{stat.label}</div>
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
+
 
       {/* Latest News & Upcoming Events */}
       <section className="py-20 bg-gray-50">
@@ -157,7 +135,7 @@ export default async function Home() {
         <div className="container mx-auto px-4">
           <div className="text-center max-w-2xl mx-auto mb-16">
             <h2 className="text-3xl md:text-4xl font-bold text-gray-900 mb-4">Explore Our Platform</h2>
-            <p className="text-lg text-gray-600">Discover all the features we've built for the Adyel Alumni community.</p>
+            <p className="text-lg text-gray-600">Discover all the features we've built for the LTC Class of 2016 community.</p>
             <div className="w-20 h-1 bg-maroon mx-auto mt-6 rounded-full"></div>
           </div>
           <div className="grid grid-cols-2 md:grid-cols-4 gap-6 max-w-6xl mx-auto">
@@ -229,7 +207,7 @@ export default async function Home() {
                   </div>
                   <h3 className="text-xl font-bold mb-3 text-white">Business Marketplace</h3>
                   <p className="text-gray-400 mb-6 text-sm leading-relaxed">
-                    Promote your business to the entire alumni network. Discover verified member-owned businesses and unlock exclusive "Adyel Discount" codes.
+                    Promote your business to the entire alumni network. Discover verified member-owned businesses and unlock exclusive "LTC Discount" codes.
                   </p>
                 </CardContent>
               </Card>
@@ -252,17 +230,8 @@ export default async function Home() {
           </div>
 
           <div className="mt-12 text-center">
-            {isLoggedIn ? (
+            {isLoggedIn && (
               <p className="text-skyblue font-bold">You are logged in and have full access to these benefits!</p>
-            ) : (
-              <div className="flex flex-col sm:flex-row gap-4 justify-center">
-                <Link href="/membership">
-                  <Button className="bg-skyblue hover:bg-blue-400 text-darkblue shadow-lg hover:shadow-xl font-bold">Register Now</Button>
-                </Link>
-                <Link href="/login">
-                  <Button variant="outline" className="border-white text-white hover:bg-white hover:text-darkblue font-bold">Log In</Button>
-                </Link>
-              </div>
             )}
           </div>
         </div>
@@ -284,16 +253,16 @@ export default async function Home() {
             <div className="w-full md:w-1/2">
               <h2 className="text-3xl md:text-4xl font-bold text-gray-900 mb-6">Our Shared Heritage</h2>
               <p className="text-lg text-gray-600 mb-6 leading-relaxed">
-                Adyel Day and Boarding Primary School has shaped the lives of countless individuals. 
-                Our alumni association was formed to bring us back together, celebrate our successes, 
-                and ensure future generations receive an even better foundation.
+                Lira Town College shaped the lives of our Class of 2016. 
+                Our alumni network was formed to unite us, celebrate our successes, 
+                and give back to our alma mater and community.
               </p>
               <ul className="space-y-4 mb-8">
                 <li className="flex items-start">
                   <div className="flex-shrink-0 w-6 h-6 rounded-full bg-pink/20 flex items-center justify-center mt-1 mr-3 text-maroon">
                     <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M5 13l4 4L19 7"></path></svg>
                   </div>
-                  <span className="text-gray-700">Connecting generations of Adyelites worldwide.</span>
+                  <span className="text-gray-700">Connecting Class of 2016 members worldwide.</span>
                 </li>
                 <li className="flex items-start">
                   <div className="flex-shrink-0 w-6 h-6 rounded-full bg-skyblue/20 flex items-center justify-center mt-1 mr-3 text-darkblue">

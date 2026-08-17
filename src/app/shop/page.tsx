@@ -87,18 +87,7 @@ export default function ShopPage() {
         </div>
       </section>
 
-      {/* CTA section */}
-      <section className="bg-darkblue py-16 text-white text-center">
-        <div className="container mx-auto px-4 max-w-2xl">
-          <h2 className="text-3xl font-bold mb-4">Are you an Alumnus?</h2>
-          <p className="text-skyblue/80 mb-8 text-lg">
-            Registered alumni get exclusive access to member-only pricing and limited edition merchandise.
-          </p>
-          <Link href="/membership">
-            <Button className="bg-maroon hover:bg-maroon-dark text-white px-8 py-3 text-lg">Join the Alumni</Button>
-          </Link>
-        </div>
-      </section>
+
     </div>
   );
 }

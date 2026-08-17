@@ -1,4 +1,3 @@
-@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap');
 @import "tailwindcss";
 
 
@@ -6,14 +5,13 @@
   --background: #ffffff;
   --foreground: #171717;
   
-  --color-maroon: #800000;
-  --color-maroon-dark: #600000;
-  --color-white: #ffffff;
-  --color-pink: #ffc0cb;
-  --color-skyblue: #87ceeb;
-  --color-darkblue: #00008b;
+  --color-maroon: #2D4998;
+  --color-maroon-dark: #1e326b;
+  --color-white: #FFFFFF;
+  --color-pink: #F2EC43;
+  --color-skyblue: #B6C1E2;
+  --color-darkblue: #5B659B;
   
-  --font-outfit: 'Outfit', sans-serif;
 }
 
 @theme inline {

@@ -88,28 +88,7 @@ export default function EventDetailsPage() {
               </CardContent>
             </Card>
 
-            <Card className="bg-gradient-to-br from-white to-gray-50 border-gray-200">
-              <CardContent className="p-6">
-                <h3 className="text-xl font-bold text-gray-900 mb-4">Tickets</h3>
-                <div className="space-y-4 mb-6">
-                  {tiers.map(t => (
-                    <div key={t.id} className="flex justify-between items-center border-b border-gray-100 pb-2">
-                      <div>
-                        <span className="font-bold text-gray-900">{t.name}</span>
-                      </div>
-                      <span className="font-medium text-maroon">UGX {parseFloat(t.price).toLocaleString()}</span>
-                    </div>
-                  ))}
-                </div>
-                
-                <Link href={`/events/${event.id}/checkout`}>
-                  <Button className="w-full text-lg py-6 shadow-xl hover:shadow-2xl">
-                    Get Tickets / RSVP
-                  </Button>
-                </Link>
-                <p className="text-xs text-center text-gray-500 mt-3">You will be required to log in.</p>
-              </CardContent>
-            </Card>
+
           </div>
 
         </div>

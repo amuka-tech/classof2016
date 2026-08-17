@@ -24,7 +24,7 @@ export default async function PublicDirectoryPage() {
             </svg>
           </div>
           <h1 className="text-4xl font-extrabold text-gray-900 mb-2">Alumni Directory</h1>
-          <p className="text-gray-500 font-medium">Connect with generations of Adyelites.</p>
+          <p className="text-gray-500 font-medium">Connect with generations of LTC Alumni.</p>
         </div>
 
         <div className="p-12">
@@ -35,18 +35,7 @@ export default async function PublicDirectoryPage() {
             view profiles, and expand your professional network.
           </p>
 
-          <div className="flex flex-col sm:flex-row gap-4 justify-center">
-            <Link href="/login" className="w-full sm:w-auto">
-              <Button size="lg" className="w-full shadow-lg hover:shadow-xl hover:-translate-y-0.5 transition-all">
-                Log In to Account
-              </Button>
-            </Link>
-            <Link href="/membership" className="w-full sm:w-auto">
-              <Button size="lg" variant="outline" className="w-full border-2 hover:bg-gray-50">
-                Join the Network
-              </Button>
-            </Link>
-          </div>
+
           
           <div className="mt-10 pt-8 border-t border-gray-100">
             <Link href="/" className="text-gray-500 hover:text-maroon font-bold text-sm transition-colors flex items-center justify-center">
